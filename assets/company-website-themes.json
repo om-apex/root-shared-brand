@@ -1,0 +1,90 @@
+{
+  "updated_at": "2026-04-10",
+  "source": "TASK-273 portfolio website refresh",
+  "themes": {
+    "om-apex": {
+      "company_name": "Om Apex Holdings",
+      "website": "https://omapex.com",
+      "tagline": "Investing in tomorrow's leaders.",
+      "fonts": {
+        "heading": "'Philosopher', serif",
+        "body": "'Manrope', sans-serif"
+      },
+      "palette": {
+        "primary": "#C9A227",
+        "primary_dark": "#A98518",
+        "accent": "#1E4D7C",
+        "page_background": "#FBF7EF",
+        "shell_surface": "#FFFDF8",
+        "shell_border": "#EADAB0",
+        "footer_background": "#FFFFFF",
+        "footer_border": "#E2DFD7",
+        "muted_text": "#64748B"
+      },
+      "notes": "Softened ivory and gold parent-company palette with navy contrast."
+    },
+    "om-ai": {
+      "company_name": "Om AI Solutions",
+      "website": "https://omaisolutions.com",
+      "tagline": "Intelligent Backbone for Your Business.",
+      "fonts": {
+        "heading": "'Playfair Display', serif",
+        "body": "'Space Grotesk', sans-serif"
+      },
+      "palette": {
+        "primary": "#1E4D7C",
+        "primary_dark": "#163B60",
+        "accent": "#C9A227",
+        "page_background": "#EDF4FB",
+        "shell_surface": "#F8FCFF",
+        "shell_border": "#C4D6EA",
+        "footer_background": "#FFFFFF",
+        "footer_border": "#D1DFEF",
+        "muted_text": "#60708A"
+      },
+      "notes": "Calm blue product-led palette with restrained gold accent."
+    },
+    "om-scm": {
+      "company_name": "Om Supply Chain",
+      "website": "https://omsupplychain.com",
+      "tagline": "Optimizing the flow of business.",
+      "fonts": {
+        "heading": "'Work Sans', sans-serif",
+        "body": "'Work Sans', sans-serif"
+      },
+      "palette": {
+        "primary": "#6B5A41",
+        "primary_dark": "#564835",
+        "accent": "#C9A227",
+        "page_background": "#F8F3EB",
+        "shell_surface": "#FCF9F4",
+        "shell_border": "#CCB8A5",
+        "footer_background": "#FBF6F0",
+        "footer_border": "#CCB8A5",
+        "muted_text": "#6B7280"
+      },
+      "notes": "Earth-brown and parchment palette for grounded operational credibility."
+    },
+    "om-luxe": {
+      "company_name": "Om Luxe Properties",
+      "website": "https://www.omluxeproperties.com",
+      "tagline": "Luxury Vacation Rentals",
+      "fonts": {
+        "heading": "'Noto Serif', serif",
+        "body": "'Noto Sans', sans-serif"
+      },
+      "palette": {
+        "primary": "#2E7D32",
+        "primary_dark": "#245F27",
+        "accent": "#C9A227",
+        "page_background": "#F6FBF7",
+        "shell_surface": "#FFFFFF",
+        "shell_border": "#D0DFD4",
+        "footer_background": "#F5FAF6",
+        "footer_border": "#D0DFD4",
+        "muted_text": "#6B7280"
+      },
+      "notes": "Restrained hospitality palette where the property media remains the hero."
+    }
+  }
+}

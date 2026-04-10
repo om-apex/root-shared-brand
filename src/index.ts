@@ -2,3 +2,4 @@
 
 export { default as OmLogo } from './OmLogo'
 export { OmLogoWithText } from './OmLogoWithText'
+export * from './companyWebsiteThemes'
