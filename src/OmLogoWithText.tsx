@@ -13,6 +13,8 @@ interface OmLogoWithTextProps {
   className?: string
   nameClassName?: string
   nameStyle?: React.CSSProperties
+  diamondColor?: string
+  pulseStrength?: 'normal' | 'elevated'
 }
 
 const sizeMap: Record<LogoSize, { px: number; nameClass: string }> = {
@@ -33,12 +35,14 @@ export function OmLogoWithText({
   className = '',
   nameClassName,
   nameStyle,
+  diamondColor,
+  pulseStrength,
 }: OmLogoWithTextProps) {
   const { px, nameClass } = sizeMap[size]
 
   return (
     <div className={`flex items-center space-x-3 ${className}`}>
-      <OmLogo size={px} />
+      <OmLogo size={px} diamondColor={diamondColor} pulseStrength={pulseStrength} />
       {showText && (
         <div className="flex flex-col leading-tight">
           <span
